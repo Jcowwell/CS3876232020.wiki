@@ -35,7 +35,8 @@ ON UPDATE NO ACTION;
 
 # Data (From Homework Assignment 3)
 
-```INSERT INTO Product
+```
+INSERT INTO Product
     (prod_id, pname, price)
 VALUES
     ('p1', 'tape', 2.5),
