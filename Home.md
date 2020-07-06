@@ -2,7 +2,7 @@ Welcome to the CS3876232020 wiki!
 
 To use this project here are the following tables, constraints, and data you will need:
 
-# Table Creation and Constraints: (Altered From Homework Assignment 3)
+# Table Creation and Constraints: (From Homework Assignment 3)
 
 ```CREATE TABLE Product(
 prod_id CHAR(10),
@@ -24,12 +24,12 @@ quantity int(11));
 
 ALTER TABLE Stock ADD CONSTRAINT pk_stock PRIMARY KEY (prod_id, dep_id);
 ALTER TABLE Stock ADD CONSTRAINT fk_stock_product FOREIGN KEY (prod_id) REFERENCES Product (prod_id)
-ON DELETE CASCADE
-ON UPDATE CASCADE;
+ON DELETE NO ACTION
+ON UPDATE NO ACTION;
 
 ALTER TABLE Stock ADD CONSTRAINT fk_stock_depot FOREIGN KEY (dep_id) REFERENCES Depot (dep_id)
-ON DELETE CASCADE;
-ON UPDATE CASCADE;
+ON DELETE NO ACTION;
+ON UPDATE NO ACTION;
 ```
 
 # Data (From Homework Assignment 3)
