@@ -4,7 +4,8 @@ To use this project here are the following tables, constraints, and data you wil
 
 # Table Creation and Constraints: (From Homework Assignment 3)
 
-```CREATE TABLE Product(
+```
+CREATE TABLE Product(
 prod_id CHAR(10),
 pname VARCHAR(30),
 price DECIMAL(10,2));
